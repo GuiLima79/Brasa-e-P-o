@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brasa e Pão — Hambúrgueres Artesanais</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header>
+  <a class="brand" href="#inicio"><span class="logo">🍔</span><span><h1>Brasa e Pão</h1><small>HAMBÚRGUERES ARTESANAIS</small></span></a>
+  <nav><a class="active" href="#inicio">INÍCIO</a><a href="#cardapio">CARDÁPIO</a><a href="#contato">CONTATO</a></nav>
+</header>
+<main id="inicio">
+  <section class="categories" aria-label="Categorias">
+    <div class="category selected" data-category="Clássicos"><img src="HB1.png"><span><b class="emoji">🍔</b> Clássicos</span></div>
+    <div class="category" data-category="Especiais"><img src="HB2.png"><span><b class="emoji">☆</b> Especiais</span></div>
+    <div class="category" data-category="Bacon Lovers"><img src="HB3.png" ><span><b class="emoji">〰</b> Bacon Lovers</span></div>
+    <div class="category" data-category="Vegetarianos"><img src="HB4.png"><span><b class="emoji">♧</b> Vegetarianos</span></div>
+    <div class="category" data-category="Combos"><img src="HB5.png"><span><b class="emoji">♜</b> Combos</span></div>
+    <div class="category" data-category="Bebidas"><img src="HB6.png"><span><b class="emoji">🥤</b> Bebidas</span></div>
+  </section>
+  <section class="hero">
+    <div class="hero-main"><div class="hero-copy"><p class="kicker">SABORES QUE FAZEM <span>A DIFERENÇA</span></p><h2>O verdadeiro<br><em>hambúrguer</em></h2><p>Pães frescos, carnes selecionadas e muito sabor em cada mordida.</p><button class="cta" onclick="document.querySelector('#cardapio').scrollIntoView({behavior:'smooth'})">VER CARDÁPIO　➜</button></div></div>
+    <div class="featured"><div><div class="tag">✦ Lanche em destaque</div><h3>Brasa Duplo</h3><p>Dois hambúrgueres, queijo cheddar, bacon crocante, alface, tomate e nosso molho especial.</p><div class="price">R$ 34,90</div><button class="cta" onclick="addCart('Brasa Duplo',34.90)">PEDIR AGORA　➜</button></div></div>
+  </section>
+  <section id="cardapio">
+    <div class="section-head"><h2><span class="symbol">🍔</span> NOSSO CARDÁPIO</h2></div>
+    <div class="products" id="products">
+      
+
+
+        <article class="product" data-cat="Clássicos"><img src="HB1.png"><div class="product-body">
+        <h3>Hambúrguer Clássico</h3><p>Pão, hambúrguer 180g, queijo cheddar, alface, tomate e molho da casa.</p><div class="product-bottom"><span class="price">R$ 22,90</span><button class="add" onclick="addCart('Hambúrguer Clássico',22.90)">+</button></div></div></article>
+      
+        <article class="product" data-cat="Clássicos"><img src="HB7.png"><div class="product-body">
+        <h3>Barbecue</h3><p>Pão, hambúrguer 180g, queijo cheddar, alface, tomate e molho Barbecue.</p><div class="product-bottom"><span class="price">R$ 32,90</span><button class="add" onclick="addCart('Hambúrguer Clássico',32.90)">+</button></div></div></article>
+
+        <article class="product" data-cat="Clássicos"><img src="HB8.png"><div class="product-body">
+        <h3>cheese burguer</h3><p>Pão, 2 hambúrgueres 180g, queijo cheddar Duplo.</p><div class="product-bottom"><span class="price">R$ 29,90</span><button class="add" onclick="addCart('Hambúrguer Clássico',29.90)">+</button></div></div></article>
+
+<!-- ####################################################################################################################################################################################################################################################################################  -->
+        <article class="product" data-cat="Especiais"><img src="HB2.png"><div class="product-body">
+        <h3>Brasa special</h3><p>Pão, hambúrguer 180g, queijo gorgonzola, cebola caramelizada, alface e molho da casa.</p><div class="product-bottom"><span class="price">R$ 27,90</span><button class="add" onclick="addCart('Blue Cheese',27.90)">+</button></div></div></article>
+
+        <article class="product" data-cat="Especiais"><img src="HB11.png"><div class="product-body">
+        <h3>Brasa Rodeio</h3><p>Pão, hambúrguer 180g, queijo cheddar, alface e molho da casa.</p><div class="product-bottom"><span class="price">R$ 28,90</span><button class="add" onclick="addCart('Cogumelos Trufados',28.90)">+</button></div></div></article>
+
+<!-- ####################################################################################################################################################################################################################################################################################  -->
+
+        <article class="product" data-cat="Bacon Lovers"><img src="HB3.png"><div class="product-body">
+        <h3>Mega Rodeio</h3><p>Pão, hambúrguer 360g, queijo cheddar, molho da casa e Bacon.</p><div class="product-bottom"><span class="price">R$ 42,90</span><button class="add" onclick="addCart('Bacon Especial',42.90)">+</button></div></div></article>
+
+        <article class="product" data-cat="Bacon Lovers"><img src="HB12.png"><div class="product-body">
+        <h3>Brasa Bacon</h3><p>Pão, hambúrguer 180g, queijo cheddar e maionese.</p><div class="product-bottom"><span class="price">R$ 45,90</span><button class="add" onclick="addCart('Bacon Especial',45.90)">+</button></div></div></article>
+
+        <article class="product" data-cat="Bacon Lovers"><img src="HB13.png"><div class="product-body">
+        <h3>Brasa Duplo</h3><p>Pão, hambúrguer 360g, queijo cheddar Duplo, maionese Dupla e Bacon Duplos.</p><div class="product-bottom"><span class="price">R$ 34,90</span><button class="add" onclick="addCart('Bacon Especial',39.90)">+</button></div></div></article>
+
+<!-- ####################################################################################################################################################################################################################################################################################  -->
+
+        <article class="product" data-cat="Vegetarianos"><img src="HB4.png"><div class="product-body">
+        <h3>Veggie Burger</h3><p>Hambúrguer de grão-de-bico, queijo vegetal, alface, tomate, cebola roxa e molho da casa.</p><div class="product-bottom"><span class="price">R$ 24,90</span><button class="add" onclick="addCart('Veggie Burger',24.90)">+</button></div></div></article>
+        
+        <article class="product" data-cat="Vegetarianos"><img src="HB14.png"><div class="product-body">
+        <h3>Veggie Soldier</h3><p>Hambúrguer de soja, queijo vegetal, alface, tomate e molho da casa.</p><div class="product-bottom"><span class="price">R$ 28,90</span><button class="add" onclick="addCart('Veggie Burger',28.90)">+</button></div></div></article>
+
+<!-- ####################################################################################################################################################################################################################################################################################  -->
+
+        <article class="product" data-cat="Combos"><img src="HB5.png"><div class="product-body">
+        <h3>Combo Clássico</h3><p>1 hambúrguer clássico + batata frita média + refrigerante 350ml.</p><div class="product-bottom"><span class="price">R$ 49,90</span><button class="add" onclick="addCart('Combo Clássico',49.90)">+</button></div></div></article> 
+        
+        <article class="product" data-cat="Combos"><img src="HB15.png"><div class="product-body">
+        <h3>Combo Junior</h3><p>1 hambúrguer clássico + batata frita pequena + suco 350ml.</p><div class="product-bottom"><span class="price">R$ 39,90</span><button class="add" onclick="addCart('Combo Clássico',39.90)">+</button></div></div></article> 
+          
+<!-- ####################################################################################################################################################################################################################################################################################  -->
+
+        <article class="product" data-cat="Bebidas"><img src="La1.png"><div class="product-body">
+        <h3>Coca Cola</h3><div class="product-bottom"><span class="price">R$ 8.90</span><button class="add" onclick="addCart('Combo Clássico',8.90)">+</button></div></div></article>
+        
+        <article class="product" data-cat="Bebidas"><img src="La2.png"><div class="product-body">
+        <h3>Coca Cola Zero</h3><div class="product-bottom"><span class="price">R$ 8.90</span><button class="add" onclick="addCart('Combo Clássico',8.90)">+</button></div></div></article>
+        
+        <article class="product" data-cat="Bebidas"><img src="La3.png"><div class="product-body">
+        <h3>Sprite</h3><div class="product-bottom"><span class="price">R$ 8.90</span><button class="add" onclick="addCart('Combo Clássico',8.90)">+</button></div></div></article>
+      
+        <article class="product" data-cat="Bebidas"><img src="La4.png"><div class="product-body">
+        <h3>Fanta Laranja</h3><div class="product-bottom"><span class="price">R$ 8.90</span><button class="add" onclick="addCart('Combo Clássico',8.90)">+</button></div></div></article>
+
+      </div>
+  </section>
+</main>
+<footer id="sobre">Brasa e Pão • Hambúrgueres artesanais, feitos com carinho e ingredientes selecionados.<p id="contato">Contato: (11) 99999-9999 • Instagram: @brasaepao</p></footer>
+<div class="cart-pill" onclick="showCart()">🛒 Carrinho <span id="count">0</span></div><div class="toast" id="toast"></div>
+<script src="script.js"></script>
+
+</body>
+</html>
